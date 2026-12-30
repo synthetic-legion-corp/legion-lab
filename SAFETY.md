@@ -24,6 +24,10 @@ or field-ready, and no code here can drive real motors or actuators.
 7. Legion Carrier: dispatch refused over the simulated load limit; battery
    reserve forces return/dock before critical.
 8. Every scenario is seeded and replayable; same seed → identical digest.
+9. Swarm OS: a mesh-partitioned node is quarantined — no new tasks or
+   coordinator commands, only autonomous local return-to-dock. Healing
+   clears quarantine, never a `SAFE_HOLD`. Out-of-order telemetry is
+   rejected.
 
 ## Merge-blocking
 

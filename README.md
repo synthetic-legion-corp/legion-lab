@@ -18,6 +18,10 @@ passing these tests does not prove any real vehicle is safe or effective.
   six named types (Legion Scout, Legion Weeder, Legion Seeder,
   Legion Sampler, Legion Sprayer, Legion Carrier). See its
   [README](projects/ag-ugv/README.md).
+- `projects/swarm-os/` — Swarm OS child simulation: civilian UGV swarm
+  nodes on the shared core — telemetry, mesh partition quarantine,
+  deterministic task allocation, return-to-dock, replay digest. See
+  its [README](projects/swarm-os/README.md).
 - `tests/` — core tests. Each project carries its own tests.
 
 Future civilian projects (for example warehouse or inspection
@@ -36,8 +40,10 @@ material.
 
 ```bash
 PYTHONPATH=src:projects/ag-ugv/src python3 -m ag_ugv.cli legion-scout --seed 42
-PYTHONPATH=src:projects/ag-ugv/src python3 -m unittest discover -s tests -v
-PYTHONPATH=src:projects/ag-ugv/src python3 -m unittest discover -s projects/ag-ugv/tests -v
+PYTHONPATH=src:projects/swarm-os/src python3 -m swarm_os.cli --seed 42
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s projects/ag-ugv/tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s projects/swarm-os/tests -v
 ```
 
 ## Contributing
