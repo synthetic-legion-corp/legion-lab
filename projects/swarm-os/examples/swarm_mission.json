@@ -1,0 +1,1 @@
+{"fault":null,"nodes":6,"project":"swarm-os","seed":42,"simulation_only":true,"tasks":[{"kind":"scout_waypoint","task_id":"scout-1","x_m":30.0,"y_m":10.0},{"kind":"scout_waypoint","task_id":"scout-2","x_m":45.0,"y_m":25.0},{"kind":"scout_waypoint","task_id":"scout-3","x_m":20.0,"y_m":40.0},{"kind":"scout_waypoint","task_id":"scout-4","x_m":55.0,"y_m":45.0}]}
