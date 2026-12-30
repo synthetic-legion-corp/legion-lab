@@ -29,6 +29,16 @@ or field-ready, and no code here can drive real motors or actuators.
    clears quarantine, never a `SAFE_HOLD`. Out-of-order telemetry is
    rejected.
 
+10. Warehouse AMR: payload over the simulated limit is refused;
+    pedestrian stop and E-stop latch `SAFE_HOLD` with no task result.
+11. Disaster mapping: hazard cells are mapped, never entered; stale
+    sensor data holds position instead of guessing.
+12. Infrastructure inspection: minimum standoff and wind limit are
+    enforced; defect flags are prompts for human review, not verdicts.
+13. Civilian drones: purpose allowlist (mapping, inspection,
+    agriculture scouting), altitude cap, and no-fly zones are checked
+    before takeoff; lost link or battery reserve returns home.
+
 ## Merge-blocking
 
 A pull request that weakens or removes a safety test, interlock, or

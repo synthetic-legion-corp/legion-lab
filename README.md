@@ -22,11 +22,16 @@ passing these tests does not prove any real vehicle is safe or effective.
   nodes on the shared core — telemetry, mesh partition quarantine,
   deterministic task allocation, return-to-dock, replay digest. See
   its [README](projects/swarm-os/README.md).
+- `projects/warehouse-amr/` — warehouse AMR pick-and-deliver, payload limits, pedestrian stop. See its [README](projects/warehouse-amr/README.md).
+- `projects/disaster-mapping/` — civilian disaster-area frontier mapping, hazard cells never entered. See its [README](projects/disaster-mapping/README.md).
+- `projects/infrastructure-inspection/` — bridge/pipeline/tower/dam inspection, standoff and wind limits. See its [README](projects/infrastructure-inspection/README.md).
+- `projects/civilian-drones/` — mapping/inspection/agriculture-scouting drone flights, altitude cap, no-fly zones, return-to-home. See its [README](projects/civilian-drones/README.md).
 - `tests/` — core tests. Each project carries its own tests.
 
-Future civilian projects (for example warehouse or inspection
-simulation) would be added under `projects/` on the same core, each by
-owner approval. This packet contains no private Synthetic Legion core
+Six civilian projects now sit on the shared core: agricultural UGV,
+Swarm OS, warehouse AMR, disaster mapping, infrastructure inspection,
+and civilian drones — each simulation only, each added by owner
+approval. This packet contains no private Synthetic Legion core
 material.
 
 ## Honest limits
@@ -44,6 +49,10 @@ PYTHONPATH=src:projects/swarm-os/src python3 -m swarm_os.cli --seed 42
 PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s tests -v
 PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s projects/ag-ugv/tests -v
 PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src python3 -m unittest discover -s projects/swarm-os/tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src python3 -m unittest discover -s projects/warehouse-amr/tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src python3 -m unittest discover -s projects/disaster-mapping/tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src python3 -m unittest discover -s projects/infrastructure-inspection/tests -v
+PYTHONPATH=src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src python3 -m unittest discover -s projects/civilian-drones/tests -v
 ```
 
 ## Contributing

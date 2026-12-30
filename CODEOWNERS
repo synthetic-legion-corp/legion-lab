@@ -5,3 +5,7 @@ projects/swarm-os/src/swarm_os/node.py @alexander-padalka
 projects/swarm-os/src/swarm_os/mesh.py @alexander-padalka
 SAFETY.md @alexander-padalka
 .github/workflows/ @alexander-padalka
+projects/warehouse-amr/src/warehouse_amr/sim.py @alexander-padalka
+projects/disaster-mapping/src/disaster_mapping/sim.py @alexander-padalka
+projects/infrastructure-inspection/src/infrastructure_inspection/sim.py @alexander-padalka
+projects/civilian-drones/src/civilian_drones/sim.py @alexander-padalka
