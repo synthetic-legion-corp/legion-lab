@@ -1,0 +1,19 @@
+{
+  "project": "warehouse-amr",
+  "seed": 42,
+  "simulation_only": true,
+  "tasks": [
+    {
+      "dropoff": [
+        9,
+        4
+      ],
+      "payload_kg": 40.0,
+      "pickup": [
+        4,
+        0
+      ],
+      "task_id": "pick-1"
+    }
+  ]
+}
