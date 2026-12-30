@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "project": {
+      "type": "string"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "simulation_only": {
+      "const": true
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "project",
+    "seed",
+    "status",
+    "simulation_only",
+    "digest"
+  ],
+  "title": "Legion Lab project: Infrastructure Inspection report",
+  "type": "object"
+}
