@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "battery_pct": {
+      "type": "number"
+    },
+    "robot_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "warehouse-amr-telemetry/v1"
+    },
+    "simulation_only": {
+      "const": true
+    },
+    "tick": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_only"
+  ],
+  "title": "Warehouse AMR telemetry frame",
+  "type": "object"
+}
