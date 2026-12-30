@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "asset_id": "bridge-1",
+      "defect_signal": 0.82,
+      "kind": "bridge",
+      "x": 60,
+      "y": 20
+    }
+  ],
+  "project": "infrastructure-inspection",
+  "seed": 42,
+  "simulation_only": true
+}
