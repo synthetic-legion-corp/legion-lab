@@ -27,13 +27,29 @@ jobs:
           if [ -n "$bad" ]; then echo "Forbidden paths: $bad"; exit 1; fi
       - name: Core tests (simulation only)
         env:
-          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
         run: python -m unittest discover -s tests -v
       - name: Ag-UGV project tests (simulation only)
         env:
-          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
         run: python -m unittest discover -s projects/ag-ugv/tests -v
       - name: Swarm OS project tests (simulation only)
         env:
-          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
         run: python -m unittest discover -s projects/swarm-os/tests -v
+      - name: warehouse-amr project tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
+        run: python -m unittest discover -s projects/warehouse-amr/tests -v
+      - name: disaster-mapping project tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
+        run: python -m unittest discover -s projects/disaster-mapping/tests -v
+      - name: infrastructure-inspection project tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
+        run: python -m unittest discover -s projects/infrastructure-inspection/tests -v
+      - name: civilian-drones project tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src:projects/swarm-os/src:projects/warehouse-amr/src:projects/disaster-mapping/src:projects/infrastructure-inspection/src:projects/civilian-drones/src
+        run: python -m unittest discover -s projects/civilian-drones/tests -v
