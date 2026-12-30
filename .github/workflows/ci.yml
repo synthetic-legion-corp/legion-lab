@@ -1,0 +1,35 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Secret and scope path guard
+        run: |
+          bad=$(git ls-files | grep -Ei '(^|/)(\.env|credentials|.*\.(pem|key))$' || true)
+          if [ -n "$bad" ]; then echo "Forbidden paths: $bad"; exit 1; fi
+      - name: Core tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src
+        run: python -m unittest discover -s tests -v
+      - name: Ag-UGV project tests (simulation only)
+        env:
+          PYTHONPATH: src:projects/ag-ugv/src
+        run: python -m unittest discover -s projects/ag-ugv/tests -v
