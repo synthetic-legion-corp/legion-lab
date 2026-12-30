@@ -1,3 +1,5 @@
+![Synthetic Legion](assets/synthetic-legion-logo.png)
+
 # Legion Lab (open-core) v0.1
 
 Public **civilian** open-core from Synthetic Legion Corp (owner:
