@@ -1,0 +1,1 @@
+{"field":{"headland_m":6.0,"length_m":100.0,"row_spacing_m":0.75,"width_m":60.0},"no_go":[{"label":"pond buffer","x_max":55.0,"x_min":40.0,"y_max":32.0,"y_min":20.0}],"seed":42,"simulation_only":true,"ugv":"legion-scout"}
