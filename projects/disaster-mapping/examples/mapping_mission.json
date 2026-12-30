@@ -1,0 +1,9 @@
+{
+  "base": [
+    0,
+    0
+  ],
+  "project": "disaster-mapping",
+  "seed": 42,
+  "simulation_only": true
+}
