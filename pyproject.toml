@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legion-lab"
+version = "0.1.0"
+description = "Legion Lab public civilian open-core: shared safety/mission/simulation core (simulation only)"
+requires-python = ">=3.11"
+authors = [{name = "Alexander Padalka / Synthetic Legion Corp"}]
+license = {text = "Apache-2.0"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

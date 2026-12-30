@@ -1,0 +1,5 @@
+# Safety-critical files require owner review.
+src/legion_lab/safety.py @alexander-padalka
+src/legion_lab/mission.py @alexander-padalka
+SAFETY.md @alexander-padalka
+.github/workflows/ @alexander-padalka
