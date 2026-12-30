@@ -1,0 +1,14 @@
+{
+  "project": "civilian-drones",
+  "purpose": "mapping",
+  "seed": 42,
+  "simulation_only": true,
+  "waypoints": [
+    {
+      "altitude_m": 60,
+      "wp_id": "wp-1",
+      "x": 100,
+      "y": 50
+    }
+  ]
+}
